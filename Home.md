@@ -35,4 +35,4 @@ Username: guest
 Password: guest
 You should now be presented with the following page:
 
-https://cmatskas.com/content/images/2014/Jul/RabbitMQManagementPortal.png(52 kB)
+https://cmatskas.com/content/images/2014/Jul/RabbitMQManagementPortal.png
