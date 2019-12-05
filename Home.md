@@ -38,3 +38,5 @@ Password: guest
 You should now be presented with the following page:
 
 https://cmatskas.com/content/images/2014/Jul/RabbitMQManagementPortal.png
+
+Official RabbitMQ webpage: [RabbitMQ Site](https://www.rabbitmq.com/)
