@@ -19,6 +19,8 @@ Usage:
 The AMQ Micro-service is completed and well documented, however, in the current state of the project, micro-services communicate to each other directly 
 using a branching design pattern. The AMQ Micro-service is prepped and ready for implementation.
 
+The way that microservice communication should work is that a microservice will send a Http post request to the AMQ microservice. From there, the AMQ microservice will persist the message into a queue. The body of the message should begin with the destination microservice for it to go. When the AMQ microservice sends the message into the queue, it separates the destination of the message from the message itself. The separation happens where the first "!" is located in the message. Example message: "UserService!Hello World". The destination is entered as a routing key into the convertAndSend method which persists the message into the queue, followed by the message itself. The current receiver class that exists within the AMQ microservice should be moved onto any microservice that should receive messages from the AMQ microservice. The receiver class uses a @RabbitListener annotation and so messages are automatically received by a active and healthy microservice. No call to the receiver should be necessary.
+
 RabbitMQ messages are not stored in a server like when using Amazon SQS, they are stored in a queue object. To view messages on the queue for debugging purposes or to view any other live RabbitMQ information, install the developer plugin for Rabbit by doing the following;
 
 # RABBITMQ WEB MANAGEMENT PLUGIN INSTALLATION
