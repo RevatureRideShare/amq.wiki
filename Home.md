@@ -21,7 +21,7 @@ using a branching design pattern. The AMQ Micro-service is prepped and ready for
 
 RabbitMQ messages are not stored in a server like when using Amazon SQS, they are stored in a queue object. To view messages on the queue for debugging purposes or to view any other live RabbitMQ information, install the developer plugin for Rabbit by doing the following;
 
-RABBITMQ WEB MANAGEMENT PLUGIN INSTALLATION
+* RABBITMQ WEB MANAGEMENT PLUGIN INSTALLATION
 RabbitMQ runs, by default, as a Windows Service and technically you shouldn’t need to do anything else to start interacting with it. RabbitMQ comes with a web-based management plugin which is part of the installation files. To install the web plugin you just need follow the steps below:
 Open an elevated command line (Run as Administrator)
 Navigate to the sbin directory of the RabbitMQ Server installation directory. Example path: C:\Program Files (x86)\RabbitMQ Server\rabbitmq_server-3.3.4\sbin
