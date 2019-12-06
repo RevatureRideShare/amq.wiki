@@ -1,3 +1,4 @@
+# What Is The AMQ?
 The AMQ micro-service uses RabbitMQ to send and receive messages. A AMQ allows us to send messages asynchronously to other microservices throughout our application. This is how microservices should communicate with each other, because RabbitMQ will automatically route messages to active and healthy microservices exclusively.
 
 Routing keys:
